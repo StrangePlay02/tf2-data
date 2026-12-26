@@ -1,0 +1,47 @@
+name: Tests and package build
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e . pytest build
+      - run: python -m pytest
+      - run: python -m build
+      - name: Verify installed wheel data outside the checkout
+        run: |
+          python -m venv "${RUNNER_TEMP}/tf2-wheel-check"
+          "${RUNNER_TEMP}/tf2-wheel-check/bin/python" -m pip install dist/*.whl
+          cd "${RUNNER_TEMP}"
+          "${RUNNER_TEMP}/tf2-wheel-check/bin/python" - <<'PY'
+          import json
+          from importlib.resources import files
+          from tf2_data import EFFECTS, DEFINDEX_NAMES
+
+          names = (
+              "effects", "war_paints", "crate_series", "schema_items",
+              "schema_overview", "item_nameids", "defindex_names", "defindex_full_names",
+          )
+          for name in names:
+              resource = files("tf2_data").joinpath("json", f"{name}.json")
+              assert json.loads(resource.read_text(encoding="utf-8")), name
+          assert EFFECTS["Burning Flames"] == 13
+          assert EFFECTS["13"] == "Burning Flames"
+          assert DEFINDEX_NAMES["Team Captain"] == [378]
+          PY
