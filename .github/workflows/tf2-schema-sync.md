@@ -336,15 +336,15 @@ it. Do not rely on `git ls-remote`: it failed TLS in a previous run.
 
 Only after confirming actionable Steam drift, first check public,
 unauthenticated `next.backpack.tf` stats or listing examples for each new
-effect. Look for an example that explicitly connects the effect name and
-candidate ID; record the exact URL and what the page actually shows. For
-example, the user supplied
+ambiguous effect, within the fetch budget below. Verify the effect name and
+its selected `priceindex` on the site; record the exact URL and what the page
+shows. Treat a confirmed association as backpack.tf's choice of ID for that
+effect. For example, the user supplied
 https://next.backpack.tf/stats?item=Brass%20Bucket&quality=Unusual&priceindex=429
-as a possible Celestial Aegis example. Verify the page content before citing
-it: a `priceindex` in a URL alone does not establish the effect name or prove
-that an inventory item or listing was observed. Do not treat an inaccessible,
-empty, or unconfirmed page as evidence. Record any limitation and continue
-with other permitted sources; never bypass access controls or anti-bot checks.
+as a possible Celestial Aegis example; verify the page content before citing
+it. Do not treat an inaccessible, empty, or unconfirmed page as evidence.
+Record any limitation and continue with other permitted sources; never bypass
+access controls or anti-bot checks.
 
 Use the Team Fortress Wiki to add release context. Start at
 https://wiki.teamfortress.com/wiki/Patches and
@@ -379,17 +379,20 @@ For each new ambiguous effect name, research before deciding whether to stop:
    `SteamDatabase/GameTracking-TF2` repository at a specific commit. Verify
    the exact ID and its role; the name and particle record alone are not
    sufficient to select an inventory effect.
-2. Use GitHub MCP read-only search and file tools to check relevant maintained
-   community sources, including `TF2Autobot/node-tf2-schema`,
-   `kubikill/tf2unboxer` and `titantf/titan` as applicable. Seek an actual
-   inventory or marketplace SKU where available; distinguish name-to-ID
-   mappings from particle-only reverse mappings. `backpack.tf`,
-   `next.backpack.tf`, and `mannco.store` may be consulted only for public,
-   unauthenticated evidence.
-3. Use at most 12 GitHub search/file calls and four non-wiki HTTPS fetches
-   total per run. These are separate from the four-page wiki limit. Use the
-   existing bounded curl settings above; for Valve's full `items_game.txt`
-   only, the maximum response size may be 12 MiB. Fetch only HTTPS from
+2. Search `next.backpack.tf` stats or listings for each ambiguous effect before
+   other external research. When the site visibly associates the effect name
+   with its selected `priceindex`, use that ID as the decisive marketplace
+   choice; no additional community source is required. Record the URL and
+   visible evidence. An unverified URL parameter is not a confirmed
+   association. Record inaccessible or inconclusive results rather than
+   guessing.
+3. Use at most 12 GitHub search/file calls and, for non-wiki HTTPS fetches,
+   at most two attempts per new ambiguous effect plus four additional fetches,
+   capped at 32 fetches per run. The initial backpack.tf checks count towards
+   this limit; if the cap prevents checking every ambiguous effect, report
+   incomplete. These limits are separate from the four-page wiki limit. Use
+   the bounded curl settings above; for Valve's full `items_game.txt` only,
+   the maximum response size may be 12 MiB. Fetch only HTTPS from
    `raw.githubusercontent.com`, `backpack.tf`, `next.backpack.tf`, or
    `mannco.store`; do not follow redirects to other hosts, send credentials,
    bypass access controls, or execute downloaded content. Search only for the
@@ -442,7 +445,10 @@ snapshot verifies the name and ID, Valve's effect or loot definitions support
 that ID's use on an item, and at least one credible independent community or
 trading source supports the same choice. A team-colour particle list alone,
 record ordering, a patch note, or the generator's last-record-wins behavior is
-not enough. An observed inventory attribute or trading SKU is stronger evidence:
+not enough. A confirmed backpack.tf effect-and-priceindex association meets
+the community or trading-source requirement; do not reject it solely because
+the detector selected a different candidate. An observed inventory attribute
+or trading SKU is stronger evidence:
 use it when available, but explicitly flag its absence rather than inventing
 one. Sources that simply repeat the Valve snapshot without selecting the
 consumer-facing ID do not independently corroborate the choice.
@@ -483,7 +489,7 @@ For each newly proposed ambiguous name, test the name-to-ID lookup, every
 verified ID-to-name lookup, and a consumer-style name-to-effect lookup using
 the proposed ID. If an actual inventory/SKU example was verified, include a
 regression based on that example. Otherwise label the test as checking the
-proposal, not as evidence of observed inventory or marketplace compatibility.
+proposal, not as evidence of an observed inventory item or trading SKU.
 
 Run the following checks, batching related commands where practical. Do not
 mask failures with `| tail` or similar pipelines: use `set -e` and, when
