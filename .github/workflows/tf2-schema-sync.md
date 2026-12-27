@@ -305,7 +305,7 @@ safe-outputs:
     labels: [tf2-schema-sync]
     draft: true
     base-branch: main
-    allowed-branches: ["v[0-9]*.[0-9]*.[0-9]*"]
+    allowed-branches: ["v*.*.*"]
     preserve-branch-name: true
     fallback-as-issue: false
 ---
