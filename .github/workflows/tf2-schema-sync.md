@@ -377,7 +377,7 @@ affected by the reported drift.
 For an example schema update, see
 https://github.com/StrangePlay02/tf2-data/commit/57e545c8259a54ad9268dcd9ddcd7dad04a9957b.
 It is a formatting and scope reference, not a substitute for current evidence
-or the tests and safeguards below.
+or the checks and safeguards below.
 
 Before writing JSON, inspect and preserve each existing file's encoding, BOM,
 line endings, indentation, key order, and trailing-newline convention. Avoid
@@ -422,26 +422,35 @@ reports those in `crate_name_variants` and preserves an approved series when
 it is still present. Do not reassign those canonical mappings or select a
 series for a new ambiguous name without human investigation.
 
-For an existing name/ID reassignment, alias conflict, or rename, do not
-silently overwrite or delete history. If a backward-compatible result cannot
-be established from the evidence, report incomplete and stop without a PR.
+Treat Steam display-name and internal-name renames of an existing defindex
+(`defindex_names` / `defindex_full_names`) as updates, not blockers. Set the
+ID-to-name entry to Steam's current name, add the new name key for that ID,
+and keep every old name key as an alias still resolving to its IDs. List each
+rename (ID, old name, new name) in the PR. These maps cannot keep two names
+for one ID, so the changed ID-to-name output is expected and is not a reason
+to stop.
+
+Never delete history. For an effect ID reassignment (an existing effect
+name whose ID differs between the approved data and the Steam snapshot), use
+PriceDB.io as the source of truth: run the PriceDB check from "Bounded
+external research" and keep or change the name-to-ID mapping to the ID
+PriceDB consistently reports. Keep every verified ID-to-name mapping, and
+list the old ID, new ID, and PriceDB evidence in the PR. Do not reassign a
+crate name to a different series. If PriceDB is unavailable or
+inconclusive, or a crate reassignment cannot be resolved, leave the mapping
+unchanged, report it in the PR, and continue with the other verified changes.
+An unresolved rename or reassignment must not block verified additions such
+as new effects.
 
 After verified data changes, update the literal `__version__` in
 `src/tf2_data/__init__.py` to `report.next_version`. Preserve major and minor.
 The package uses setuptools_scm: this source version does not itself publish
 or tag a release. Explain the intended matching release tag in the PR.
 
-## 3. Add regression tests and validate
+## 3. Validate
 
-Add focused tests to the existing test suite for every new effect's exact
-verified name/ID in both directions, and new or corrected item/crate mappings.
-Hard-code verified expected IDs in regression tests; do not derive the
-expected values from the generated file being tested. Preserve existing tests.
-For each newly proposed ambiguous name, test the name-to-ID lookup, every
-verified ID-to-name lookup, and a consumer-style name-to-effect lookup using
-the proposed ID. If an actual inventory/SKU example was verified, include a
-regression based on that example. Otherwise label the test as checking the
-proposal, not as evidence of an observed inventory item or trading SKU.
+Do not add or modify files under `tests/`. Run the existing test suite
+unchanged, then spot-check the new data during this run only.
 
 Run the following checks, batching related commands where practical. Do not
 mask failures with `| tail` or similar pipelines: use `set -e` and, when
@@ -455,9 +464,14 @@ python -m build
 ```
 
 Install the built wheel into a clean temporary virtual environment outside
-the checkout and verify the new mappings using `from tf2_data import EFFECTS`
-(and the relevant item/crate exports). Confirm all bundled JSON is present.
-Run from outside the repository so the checkout cannot shadow the wheel.
+the checkout. Run from outside the repository so the checkout cannot shadow
+the wheel, and confirm all bundled JSON is present. In that environment, run
+a temporary spot-check (outside the checkout, never committed): for each
+changed category (`effects`, `defindex_names`, `defindex_full_names`,
+`crate_series`), randomly pick one changed entry and assert it against
+hard-coded verified values, not values read from the generated files. For
+the picked effect, check name-to-ID, ID-to-name, and a consumer-style
+`EFFECTS[name]` lookup. Report the picked entries and results in the PR.
 Fix failures within scope; otherwise report incomplete without opening a PR.
 After successful checks and commit, promptly request the PR without repeating
 completed inspections or validations.
@@ -468,21 +482,24 @@ Use only the create-pull-request safe output. Set `branch` to `report.branch`
 and include the next version in the title. Describe:
 
 - exact added/corrected name-ID pairs and any compatibility concerns;
+- item renames applied (ID, old name, new name, retained alias) and any
+  effect ID reassignments resolved by PriceDB (old ID, new ID, evidence), and
+  unresolved reassignments left unchanged;
 - for each ambiguous name, the proposed ID and alternatives, exact evidence
   and immutable source revisions where available, rationale, confidence,
   conflicts, unavailable sources, and whether an actual inventory/SKU example
-  was observed; identify proposal-only tests and real-example tests separately;
+  was observed;
 - Valve endpoint URLs (without credentials), English language, retrieval time,
   snapshot hashes, and relevant source records;
 - relevant wiki links and what they corroborate, clearly separated from
   Valve-verified IDs; any wiki/Steam contradictions, unavailable pages, or
   lack of a relevant patch within the lookup budget;
 - historical entries retained and any missing schema data;
-- executed test/build/wheel checks and their results;
+- executed test/build/wheel checks, the spot-checked entries, and results;
 - the intended patch release tag and need for human review.
 
-Only edit `src/tf2_data/json/`, `src/tf2_data/__init__.py`, `tests/`, and
-directly related `README.md` documentation. Do not modify workflows,
+Only edit `src/tf2_data/json/`, `src/tf2_data/__init__.py`, and directly
+related `README.md` documentation. Do not modify workflows,
 dependencies, or unrelated library behavior. Never include secrets or raw
 authenticated request URLs in output. Human reviewers decide whether to
 merge and release; consumers still require dependency updates and rebuilds.
