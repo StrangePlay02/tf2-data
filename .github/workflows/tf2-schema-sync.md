@@ -14,6 +14,12 @@ on:
       uses: actions/github-script@v9.0.0
       with:
         script: |
+          // Manual runs are neither limited by nor counted against the budget.
+          if (context.eventName === 'workflow_dispatch') {
+            core.info('Manual run: monthly agent budget does not apply.');
+            core.setOutput('within_budget', 'true');
+            return;
+          }
           const limit = 6;
           const start = new Date();
           start.setUTCDate(1);
@@ -31,6 +37,7 @@ on:
           }
           let used = 0;
           for (const run of runs) {
+            if (run.event === 'workflow_dispatch') continue;
             const jobs = await github.paginate(github.rest.actions.listJobsForWorkflowRun, {
               owner, repo, run_id: run.id, filter: 'all', per_page: 100,
             });
@@ -42,7 +49,7 @@ on:
               if (started >= start.getTime()) used++;
             }
           }
-          core.info(`Agent executions this month: ${used}/${limit}`);
+          core.info(`Scheduled agent executions this month: ${used}/${limit}`);
           core.setOutput('within_budget', used < limit ? 'true' : 'false');
           if (used >= limit) core.notice('Monthly agent budget exhausted; no further agent runs this month.');
     - uses: actions/checkout@v7.0.1
@@ -258,7 +265,8 @@ permissions:
 engine: copilot
 model: small
 max-ai-credits: 40
-max-daily-ai-credits: 50
+# Manual runs get an empty cap, which skips gh-aw's daily guardrail.
+max-daily-ai-credits: ${{ github.event_name != 'workflow_dispatch' && '50' || '' }}
 max-turns: 60
 timeout-minutes: 20
 
