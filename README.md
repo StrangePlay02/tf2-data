@@ -37,6 +37,15 @@ python -m pip install --upgrade tf2-data
 pytest
 ```
 
+## TF2 schema sync workflow
+The schema sync workflow creates draft pull requests with the GitHub Actions token.
+An administrator must enable **Settings → Actions → General → Workflow permissions
+→ Allow GitHub Actions to create and approve pull requests** and save the setting.
+An organization policy may also need to allow it. Without this setting, the
+`safe_outputs` job cannot create a pull request even though it requests
+`pull-requests: write`. Its fallback issue cannot be created if repository issues
+are disabled.
+
 ## Update files after new update
 If the package is not up-to-date, run this snippet to update your local files.
 
