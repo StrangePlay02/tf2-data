@@ -40371,39 +40371,39 @@
     "AsiaFortress Highlander Open Participant Summer 2026": [
         19249
     ],
-    "19250": "Operation Mooncrash 1st Place Medal",
+    "19250": "Operation Mooncrash 1st Place",
     "Operation Mooncrash 1st Place Medal": [
         19250
     ],
-    "19251": "Operation Mooncrash 2nd Place Medal",
+    "19251": "Operation Mooncrash 2nd Place",
     "Operation Mooncrash 2nd Place Medal": [
         19251
     ],
-    "19252": "Operation Mooncrash 3rd Place Medal",
+    "19252": "Operation Mooncrash 3rd Place",
     "Operation Mooncrash 3rd Place Medal": [
         19252
     ],
-    "19253": "Operation Mooncrash Winner Medal",
+    "19253": "Operation Mooncrash Winner",
     "Operation Mooncrash Winner Medal": [
         19253
     ],
-    "19254": "Operation Mooncrash Runner-up Medal",
+    "19254": "Operation Mooncrash Runner-up",
     "Operation Mooncrash Runner-up Medal": [
         19254
     ],
-    "19255": "Americana Contest 1st Place Medal",
+    "19255": "Americana Contest 1st Place",
     "Americana Contest 1st Place Medal": [
         19255
     ],
-    "19256": "Americana Contest 2nd Place Medal",
+    "19256": "Americana Contest 2nd Place",
     "Americana Contest 2nd Place Medal": [
         19256
     ],
-    "19257": "Americana Contest 3rd Place Medal",
+    "19257": "Americana Contest 3rd Place",
     "Americana Contest 3rd Place Medal": [
         19257
     ],
-    "19258": "Americana Contest Runner-up Medal",
+    "19258": "Americana Contest Runner-up",
     "Americana Contest Runner-up Medal": [
         19258
     ],
@@ -46458,5 +46458,840 @@
     "31657": "Twain Tassets",
     "Twain Tassets": [
         31657
+    ],
+    "1207": "MvM Coastrock",
+    "MvM Coastrock": [
+        1207
+    ],
+    "1208": "MvM Sequoia Trees",
+    "MvM Sequoia Trees": [
+        1208
+    ],
+    "1209": "MvM Maple Trees",
+    "MvM Maple Trees": [
+        1209
+    ],
+    "1210": "MvM Combat Tank",
+    "MvM Combat Tank": [
+        1210
+    ],
+    "1211": "MvM More Tanks",
+    "MvM More Tanks": [
+        1211
+    ],
+    "1212": "MvM Sequoia",
+    "MvM Sequoia": [
+        1212
+    ],
+    "1213": "MvM Dockyard",
+    "MvM Dockyard": [
+        1213
+    ],
+    "2182": "Map Token Bundle 33",
+    "Map Token Bundle 33": [
+        2182
+    ],
+    "2577": "Map Token Permafrost",
+    "Map Token Permafrost": [
+        2577
+    ],
+    "2578": "Map Token Sawtooth",
+    "Map Token Sawtooth": [
+        2578
+    ],
+    "2579": "Map Token Outpost",
+    "Map Token Outpost": [
+        2579
+    ],
+    "2580": "Map Token Fjord",
+    "Map Token Fjord": [
+        2580
+    ],
+    "2581": "Map Token Snowbank",
+    "Map Token Snowbank": [
+        2581
+    ],
+    "5984": "Self Gift - Stocking Stuffer 2026",
+    "Self Gift - Stocking Stuffer 2026": [
+        5984
+    ],
+    "5985": "Winter 2026 Cosmetic Key",
+    "Winter 2026 Cosmetic Key": [
+        5985
+    ],
+    "5986": "Winter 2026 Cosmetic Case",
+    "Winter 2026 Cosmetic Case": [
+        5986
+    ],
+    "6694": "Strange Filter: Permafrost (Community)",
+    "Strange Filter: Permafrost (Community)": [
+        6694
+    ],
+    "6695": "Strange Filter: Sawtooth (Community)",
+    "Strange Filter: Sawtooth (Community)": [
+        6695
+    ],
+    "6696": "Strange Filter: Outpost (Community)",
+    "Strange Filter: Outpost (Community)": [
+        6696
+    ],
+    "6697": "Strange Filter: Fjord (Community)",
+    "Strange Filter: Fjord (Community)": [
+        6697
+    ],
+    "6698": "Strange Filter: Snowbank (Community)",
+    "Strange Filter: Snowbank (Community)": [
+        6698
+    ],
+    "Operation Mooncrash 1st Place": [
+        19250
+    ],
+    "Operation Mooncrash 2nd Place": [
+        19251
+    ],
+    "Operation Mooncrash 3rd Place": [
+        19252
+    ],
+    "Operation Mooncrash Winner": [
+        19253
+    ],
+    "Operation Mooncrash Runner-up": [
+        19254
+    ],
+    "Americana Contest 1st Place": [
+        19255
+    ],
+    "Americana Contest 2nd Place": [
+        19256
+    ],
+    "Americana Contest 3rd Place": [
+        19257
+    ],
+    "Americana Contest Runner-up": [
+        19258
+    ],
+    "19259": "AsiaFortress Hunt Vanquisher Winter 2027",
+    "AsiaFortress Hunt Vanquisher Winter 2027": [
+        19259
+    ],
+    "19260": "AsiaFortress Hunt Conqueror Winter 2027",
+    "AsiaFortress Hunt Conqueror Winter 2027": [
+        19260
+    ],
+    "19261": "AsiaFortress Highlander Cup 1st Place Winter 2027",
+    "AsiaFortress Highlander Cup 1st Place Winter 2027": [
+        19261
+    ],
+    "19262": "AsiaFortress Highlander Cup 2nd Place Winter 2027",
+    "AsiaFortress Highlander Cup 2nd Place Winter 2027": [
+        19262
+    ],
+    "19263": "AsiaFortress Highlander Cup 3rd Place Winter 2027",
+    "AsiaFortress Highlander Cup 3rd Place Winter 2027": [
+        19263
+    ],
+    "19264": "AsiaFortress Highlander Cup Participant Winter 2027",
+    "AsiaFortress Highlander Cup Participant Winter 2027": [
+        19264
+    ],
+    "19265": "AsiaFortress Open 1st Place Winter 2027",
+    "AsiaFortress Open 1st Place Winter 2027": [
+        19265
+    ],
+    "19266": "AsiaFortress Open 2nd Place Winter 2027",
+    "AsiaFortress Open 2nd Place Winter 2027": [
+        19266
+    ],
+    "19267": "AsiaFortress Open 3rd Place Winter 2027",
+    "AsiaFortress Open 3rd Place Winter 2027": [
+        19267
+    ],
+    "19268": "AsiaFortress Invite Participant Winter 2027",
+    "AsiaFortress Invite Participant Winter 2027": [
+        19268
+    ],
+    "19269": "AsiaFortress Open Participant Winter 2027",
+    "AsiaFortress Open Participant Winter 2027": [
+        19269
+    ],
+    "19270": "RGLgg Highlander Invite Champions Season 23",
+    "RGLgg Highlander Invite Champions Season 23": [
+        19270
+    ],
+    "19271": "RGLgg Highlander Invite 2nd Place Season 23",
+    "RGLgg Highlander Invite 2nd Place Season 23": [
+        19271
+    ],
+    "19272": "RGLgg Highlander Invite 3rd Place Season 23",
+    "RGLgg Highlander Invite 3rd Place Season 23": [
+        19272
+    ],
+    "19273": "RGLgg Highlander Invite Participant Season 23",
+    "RGLgg Highlander Invite Participant Season 23": [
+        19273
+    ],
+    "19274": "RGLgg Highlander Advanced Champions Season 23",
+    "RGLgg Highlander Advanced Champions Season 23": [
+        19274
+    ],
+    "19275": "RGLgg Highlander Advanced 2nd Place Season 23",
+    "RGLgg Highlander Advanced 2nd Place Season 23": [
+        19275
+    ],
+    "19276": "RGLgg Highlander Advanced 3rd Place Season 23",
+    "RGLgg Highlander Advanced 3rd Place Season 23": [
+        19276
+    ],
+    "19277": "RGLgg Highlander Advanced Participant Season 23",
+    "RGLgg Highlander Advanced Participant Season 23": [
+        19277
+    ],
+    "19278": "RGLgg Highlander Main Champions Season 23",
+    "RGLgg Highlander Main Champions Season 23": [
+        19278
+    ],
+    "19279": "RGLgg Highlander Main 2nd Place Season 23",
+    "RGLgg Highlander Main 2nd Place Season 23": [
+        19279
+    ],
+    "19280": "RGLgg Highlander Main 3rd Place Season 23",
+    "RGLgg Highlander Main 3rd Place Season 23": [
+        19280
+    ],
+    "19281": "RGLgg Highlander Main Participant Season 23",
+    "RGLgg Highlander Main Participant Season 23": [
+        19281
+    ],
+    "19282": "RGLgg Highlander Intermediate Champions Season 23",
+    "RGLgg Highlander Intermediate Champions Season 23": [
+        19282
+    ],
+    "19283": "RGLgg Highlander Intermediate 2nd Place Season 23",
+    "RGLgg Highlander Intermediate 2nd Place Season 23": [
+        19283
+    ],
+    "19284": "RGLgg Highlander Intermediate 3rd Place Season 23",
+    "RGLgg Highlander Intermediate 3rd Place Season 23": [
+        19284
+    ],
+    "19285": "RGLgg Highlander Intermediate Participant Season 23",
+    "RGLgg Highlander Intermediate Participant Season 23": [
+        19285
+    ],
+    "19286": "RGLgg Highlander Amateur Participant Season 23",
+    "RGLgg Highlander Amateur Participant Season 23": [
+        19286
+    ],
+    "19287": "RGLgg Highlander Newcomer Participant Season 23",
+    "RGLgg Highlander Newcomer Participant Season 23": [
+        19287
+    ],
+    "19288": "RGLgg 6v6 Invite Champions Miniseason Spring 26",
+    "RGLgg 6v6 Invite Champions Miniseason Spring 26": [
+        19288
+    ],
+    "19289": "RGLgg 6v6 Invite 2nd Place Miniseason Spring 26",
+    "RGLgg 6v6 Invite 2nd Place Miniseason Spring 26": [
+        19289
+    ],
+    "19290": "RGLgg 6v6 Invite 3rd Place Miniseason Spring 26",
+    "RGLgg 6v6 Invite 3rd Place Miniseason Spring 26": [
+        19290
+    ],
+    "19291": "RGLgg 6v6 Invite Participant Miniseason Spring 26",
+    "RGLgg 6v6 Invite Participant Miniseason Spring 26": [
+        19291
+    ],
+    "19292": "RGLgg 6v6 Main BLU Champions Miniseason Spring 26",
+    "RGLgg 6v6 Main BLU Champions Miniseason Spring 26": [
+        19292
+    ],
+    "19293": "RGLgg 6v6 Main BLU 2nd Place Miniseason Spring 26",
+    "RGLgg 6v6 Main BLU 2nd Place Miniseason Spring 26": [
+        19293
+    ],
+    "19294": "RGLgg 6v6 Main BLU 3rd Place Miniseason Spring 26",
+    "RGLgg 6v6 Main BLU 3rd Place Miniseason Spring 26": [
+        19294
+    ],
+    "19295": "RGLgg 6v6 Main BLU Participant Miniseason Spring 26",
+    "RGLgg 6v6 Main BLU Participant Miniseason Spring 26": [
+        19295
+    ],
+    "19296": "RGLgg 6v6 Main RED Champions Miniseason Spring 26",
+    "RGLgg 6v6 Main RED Champions Miniseason Spring 26": [
+        19296
+    ],
+    "19297": "RGLgg 6v6 Main RED 2nd Place Miniseason Spring 26",
+    "RGLgg 6v6 Main RED 2nd Place Miniseason Spring 26": [
+        19297
+    ],
+    "19298": "RGLgg 6v6 Main RED 3rd Place Miniseason Spring 26",
+    "RGLgg 6v6 Main RED 3rd Place Miniseason Spring 26": [
+        19298
+    ],
+    "19299": "RGLgg 6v6 Main RED Participant Miniseason Spring 26",
+    "RGLgg 6v6 Main RED Participant Miniseason Spring 26": [
+        19299
+    ],
+    "19300": "RGLgg 6v6 Amateur BLU Participant Miniseason Spring 26",
+    "RGLgg 6v6 Amateur BLU Participant Miniseason Spring 26": [
+        19300
+    ],
+    "19301": "RGLgg 6v6 Amateur RED Participant Miniseason Spring 26",
+    "RGLgg 6v6 Amateur RED Participant Miniseason Spring 26": [
+        19301
+    ],
+    "19302": "Polish Highlander Tournament 1st Place Season 3",
+    "Polish Highlander Tournament 1st Place Season 3": [
+        19302
+    ],
+    "19303": "Polish Highlander Tournament 2nd Place Season 3",
+    "Polish Highlander Tournament 2nd Place Season 3": [
+        19303
+    ],
+    "19304": "Polish Highlander Tournament 3rd Place Season 3",
+    "Polish Highlander Tournament 3rd Place Season 3": [
+        19304
+    ],
+    "19305": "Polish Highlander Tournament Participant Season 3",
+    "Polish Highlander Tournament Participant Season 3": [
+        19305
+    ],
+    "19306": "Polish Highlander Tournament Staff Season 3",
+    "Polish Highlander Tournament Staff Season 3": [
+        19306
+    ],
+    "19307": "Jump4Charity Soldier 1st Place Autumn 2026",
+    "Jump4Charity Soldier 1st Place Autumn 2026": [
+        19307
+    ],
+    "19308": "Jump4Charity Soldier 2nd Place Autumn 2026",
+    "Jump4Charity Soldier 2nd Place Autumn 2026": [
+        19308
+    ],
+    "19309": "Jump4Charity Soldier 3rd Place Autumn 2026",
+    "Jump4Charity Soldier 3rd Place Autumn 2026": [
+        19309
+    ],
+    "19310": "Jump4Charity Participant Autumn 2026",
+    "Jump4Charity Participant Autumn 2026": [
+        19310
+    ],
+    "19311": "Jump4Charity Contributor Autumn 2026",
+    "Jump4Charity Contributor Autumn 2026": [
+        19311
+    ],
+    "19312": "QEL Ultiduo NA Invite First Place Season 1",
+    "QEL Ultiduo NA Invite First Place Season 1": [
+        19312
+    ],
+    "19313": "QEL Ultiduo NA Invite Second Place Season 1",
+    "QEL Ultiduo NA Invite Second Place Season 1": [
+        19313
+    ],
+    "19314": "QEL Ultiduo NA Invite Third Place Season 1",
+    "QEL Ultiduo NA Invite Third Place Season 1": [
+        19314
+    ],
+    "19315": "QEL Ultiduo NA Invite Participant Season 1",
+    "QEL Ultiduo NA Invite Participant Season 1": [
+        19315
+    ],
+    "19316": "QEL Ultiduo NA Div1 First Place Season 1",
+    "QEL Ultiduo NA Div1 First Place Season 1": [
+        19316
+    ],
+    "19317": "QEL Ultiduo NA Div1 Second Place Season 1",
+    "QEL Ultiduo NA Div1 Second Place Season 1": [
+        19317
+    ],
+    "19318": "QEL Ultiduo NA Div1 Third Place Season 1",
+    "QEL Ultiduo NA Div1 Third Place Season 1": [
+        19318
+    ],
+    "19319": "QEL Ultiduo NA Div1 Participant Season 1",
+    "QEL Ultiduo NA Div1 Participant Season 1": [
+        19319
+    ],
+    "19320": "QEL Ultiduo NA Div2 First Place Season 1",
+    "QEL Ultiduo NA Div2 First Place Season 1": [
+        19320
+    ],
+    "19321": "QEL Ultiduo NA Div2 Second Place Season 1",
+    "QEL Ultiduo NA Div2 Second Place Season 1": [
+        19321
+    ],
+    "19322": "QEL Ultiduo NA Div2 Third Place Season 1",
+    "QEL Ultiduo NA Div2 Third Place Season 1": [
+        19322
+    ],
+    "19323": "QEL Ultiduo NA Div2 Participant Season 1",
+    "QEL Ultiduo NA Div2 Participant Season 1": [
+        19323
+    ],
+    "19324": "QEL Ultiduo NA Div3 First Place Season 1",
+    "QEL Ultiduo NA Div3 First Place Season 1": [
+        19324
+    ],
+    "19325": "QEL Ultiduo NA Div3 Second Place Season 1",
+    "QEL Ultiduo NA Div3 Second Place Season 1": [
+        19325
+    ],
+    "19326": "QEL Ultiduo NA Div3 Third Place Season 1",
+    "QEL Ultiduo NA Div3 Third Place Season 1": [
+        19326
+    ],
+    "19327": "QEL Ultiduo NA Div3 Participant Season 1",
+    "QEL Ultiduo NA Div3 Participant Season 1": [
+        19327
+    ],
+    "19328": "QEL Ultiduo EU Invite First Place Season 1",
+    "QEL Ultiduo EU Invite First Place Season 1": [
+        19328
+    ],
+    "19329": "QEL Ultiduo EU Invite Second Place Season 1",
+    "QEL Ultiduo EU Invite Second Place Season 1": [
+        19329
+    ],
+    "19330": "QEL Ultiduo EU Invite Third Place Season 1",
+    "QEL Ultiduo EU Invite Third Place Season 1": [
+        19330
+    ],
+    "19331": "QEL Ultiduo EU Invite Participant Season 1",
+    "QEL Ultiduo EU Invite Participant Season 1": [
+        19331
+    ],
+    "19332": "QEL Ultiduo EU Div1 First Place Season 1",
+    "QEL Ultiduo EU Div1 First Place Season 1": [
+        19332
+    ],
+    "19333": "QEL Ultiduo EU Div1 Second Place Season 1",
+    "QEL Ultiduo EU Div1 Second Place Season 1": [
+        19333
+    ],
+    "19334": "QEL Ultiduo EU Div1 Third Place Season 1",
+    "QEL Ultiduo EU Div1 Third Place Season 1": [
+        19334
+    ],
+    "19335": "QEL Ultiduo EU Div1 Participant Season 1",
+    "QEL Ultiduo EU Div1 Participant Season 1": [
+        19335
+    ],
+    "19336": "QEL Ultiduo EU Div2 First Place Season 1",
+    "QEL Ultiduo EU Div2 First Place Season 1": [
+        19336
+    ],
+    "19337": "QEL Ultiduo EU Div2 Second Place Season 1",
+    "QEL Ultiduo EU Div2 Second Place Season 1": [
+        19337
+    ],
+    "19338": "QEL Ultiduo EU Div2 Third Place Season 1",
+    "QEL Ultiduo EU Div2 Third Place Season 1": [
+        19338
+    ],
+    "19339": "QEL Ultiduo EU Div2 Participant Season 1",
+    "QEL Ultiduo EU Div2 Participant Season 1": [
+        19339
+    ],
+    "19340": "QEL Ultiduo EU Div3 First Place Season 1",
+    "QEL Ultiduo EU Div3 First Place Season 1": [
+        19340
+    ],
+    "19341": "QEL Ultiduo EU Div3 Second Place Season 1",
+    "QEL Ultiduo EU Div3 Second Place Season 1": [
+        19341
+    ],
+    "19342": "QEL Ultiduo EU Div3 Third Place Season 1",
+    "QEL Ultiduo EU Div3 Third Place Season 1": [
+        19342
+    ],
+    "19343": "QEL Ultiduo EU Div3 Participant Season 1",
+    "QEL Ultiduo EU Div3 Participant Season 1": [
+        19343
+    ],
+    "19344": "QEL Ultiduo Staff Season 1",
+    "QEL Ultiduo Staff Season 1": [
+        19344
+    ],
+    "19345": "QEL Training Grounds 6s NA Invite First Place Training I",
+    "QEL Training Grounds 6s NA Invite First Place Training I": [
+        19345
+    ],
+    "19346": "QEL Training Grounds 6s NA Invite Second Place Training I",
+    "QEL Training Grounds 6s NA Invite Second Place Training I": [
+        19346
+    ],
+    "19347": "QEL Training Grounds 6s NA Invite Third Place Training I",
+    "QEL Training Grounds 6s NA Invite Third Place Training I": [
+        19347
+    ],
+    "19348": "QEL Training Grounds 6s NA Invite Participant Training I",
+    "QEL Training Grounds 6s NA Invite Participant Training I": [
+        19348
+    ],
+    "19349": "QEL Training Grounds 6s EU Invite First Place Training I",
+    "QEL Training Grounds 6s EU Invite First Place Training I": [
+        19349
+    ],
+    "19350": "QEL Training Grounds 6s EU Invite Second Place Training I",
+    "QEL Training Grounds 6s EU Invite Second Place Training I": [
+        19350
+    ],
+    "19351": "QEL Training Grounds 6s EU Invite Third Place Training I",
+    "QEL Training Grounds 6s EU Invite Third Place Training I": [
+        19351
+    ],
+    "19352": "QEL Training Grounds 6s EU Invite Participant Training I",
+    "QEL Training Grounds 6s EU Invite Participant Training I": [
+        19352
+    ],
+    "19353": "QEL Training Grounds 6s Staff Training I",
+    "QEL Training Grounds 6s Staff Training I": [
+        19353
+    ],
+    "19354": "QEL Honorbound 3v3 Shogun First Place Season 1",
+    "QEL Honorbound 3v3 Shogun First Place Season 1": [
+        19354
+    ],
+    "19355": "QEL Honorbound 3v3 Shogun Second Place Season 1",
+    "QEL Honorbound 3v3 Shogun Second Place Season 1": [
+        19355
+    ],
+    "19356": "QEL Honorbound 3v3 Shogun Third Place Season 1",
+    "QEL Honorbound 3v3 Shogun Third Place Season 1": [
+        19356
+    ],
+    "19357": "QEL Honorbound 3v3 Shogun Participant Season 1",
+    "QEL Honorbound 3v3 Shogun Participant Season 1": [
+        19357
+    ],
+    "19358": "QEL Honorbound 3v3 Samurai First Place Season 1",
+    "QEL Honorbound 3v3 Samurai First Place Season 1": [
+        19358
+    ],
+    "19359": "QEL Honorbound 3v3 Samurai Second Place Season 1",
+    "QEL Honorbound 3v3 Samurai Second Place Season 1": [
+        19359
+    ],
+    "19360": "QEL Honorbound 3v3 Samurai Third Place Season 1",
+    "QEL Honorbound 3v3 Samurai Third Place Season 1": [
+        19360
+    ],
+    "19361": "QEL Honorbound 3v3 Samurai Participant Season 1",
+    "QEL Honorbound 3v3 Samurai Participant Season 1": [
+        19361
+    ],
+    "19362": "QEL Honorbound 3v3 Ronin First Place Season 1",
+    "QEL Honorbound 3v3 Ronin First Place Season 1": [
+        19362
+    ],
+    "19363": "QEL Honorbound 3v3 Ronin Second Place Season 1",
+    "QEL Honorbound 3v3 Ronin Second Place Season 1": [
+        19363
+    ],
+    "19364": "QEL Honorbound 3v3 Ronin Third Place Season 1",
+    "QEL Honorbound 3v3 Ronin Third Place Season 1": [
+        19364
+    ],
+    "19365": "QEL Honorbound 3v3 Ronin Participant Season 1",
+    "QEL Honorbound 3v3 Ronin Participant Season 1": [
+        19365
+    ],
+    "19366": "QEL Honorbound 3v3 Staff Season 1",
+    "QEL Honorbound 3v3 Staff Season 1": [
+        19366
+    ],
+    "19367": "QEL 4s NA Invite First Place Season 1",
+    "QEL 4s NA Invite First Place Season 1": [
+        19367
+    ],
+    "19368": "QEL 4s NA Invite Second Place Season 1",
+    "QEL 4s NA Invite Second Place Season 1": [
+        19368
+    ],
+    "19369": "QEL 4s NA Invite Third Place Season 1",
+    "QEL 4s NA Invite Third Place Season 1": [
+        19369
+    ],
+    "19370": "QEL 4s NA Invite Participant Season 1",
+    "QEL 4s NA Invite Participant Season 1": [
+        19370
+    ],
+    "19371": "QEL 4s NA Div1 First Place Season 1",
+    "QEL 4s NA Div1 First Place Season 1": [
+        19371
+    ],
+    "19372": "QEL 4s NA Div1 Second Place Season 1",
+    "QEL 4s NA Div1 Second Place Season 1": [
+        19372
+    ],
+    "19373": "QEL 4s NA Div1 Third Place Season 1",
+    "QEL 4s NA Div1 Third Place Season 1": [
+        19373
+    ],
+    "19374": "QEL 4s NA Div1 Participant Season 1",
+    "QEL 4s NA Div1 Participant Season 1": [
+        19374
+    ],
+    "19375": "QEL 4s NA Div2 First Place Season 1",
+    "QEL 4s NA Div2 First Place Season 1": [
+        19375
+    ],
+    "19376": "QEL 4s NA Div2 Second Place Season 1",
+    "QEL 4s NA Div2 Second Place Season 1": [
+        19376
+    ],
+    "19377": "QEL 4s NA Div2 Third Place Season 1",
+    "QEL 4s NA Div2 Third Place Season 1": [
+        19377
+    ],
+    "19378": "QEL 4s NA Div2 Participant Season 1",
+    "QEL 4s NA Div2 Participant Season 1": [
+        19378
+    ],
+    "19379": "QEL 4s NA Div3 First Place Season 1",
+    "QEL 4s NA Div3 First Place Season 1": [
+        19379
+    ],
+    "19380": "QEL 4s NA Div3 Second Place Season 1",
+    "QEL 4s NA Div3 Second Place Season 1": [
+        19380
+    ],
+    "19381": "QEL 4s NA Div3 Third Place Season 1",
+    "QEL 4s NA Div3 Third Place Season 1": [
+        19381
+    ],
+    "19382": "QEL 4s NA Div3 Participant Season 1",
+    "QEL 4s NA Div3 Participant Season 1": [
+        19382
+    ],
+    "19383": "QEL 4s EU Invite First Place Season 1",
+    "QEL 4s EU Invite First Place Season 1": [
+        19383
+    ],
+    "19384": "QEL 4s EU Invite Second Place Season 1",
+    "QEL 4s EU Invite Second Place Season 1": [
+        19384
+    ],
+    "19385": "QEL 4s EU Invite Third Place Season 1",
+    "QEL 4s EU Invite Third Place Season 1": [
+        19385
+    ],
+    "19386": "QEL 4s EU Invite Participant Season 1",
+    "QEL 4s EU Invite Participant Season 1": [
+        19386
+    ],
+    "19387": "QEL 4s EU Div1 First Place Season 1",
+    "QEL 4s EU Div1 First Place Season 1": [
+        19387
+    ],
+    "19388": "QEL 4s EU Div1 Second Place Season 1",
+    "QEL 4s EU Div1 Second Place Season 1": [
+        19388
+    ],
+    "19389": "QEL 4s EU Div1 Third Place Season 1",
+    "QEL 4s EU Div1 Third Place Season 1": [
+        19389
+    ],
+    "19390": "QEL 4s EU Div1 Participant Season 1",
+    "QEL 4s EU Div1 Participant Season 1": [
+        19390
+    ],
+    "19391": "QEL 4s EU Div2 First Place Season 1",
+    "QEL 4s EU Div2 First Place Season 1": [
+        19391
+    ],
+    "19392": "QEL 4s EU Div2 Second Place Season 1",
+    "QEL 4s EU Div2 Second Place Season 1": [
+        19392
+    ],
+    "19393": "QEL 4s EU Div2 Third Place Season 1",
+    "QEL 4s EU Div2 Third Place Season 1": [
+        19393
+    ],
+    "19394": "QEL 4s EU Div2 Participant Season 1",
+    "QEL 4s EU Div2 Participant Season 1": [
+        19394
+    ],
+    "19395": "QEL 4s EU Div3 First Place Season 1",
+    "QEL 4s EU Div3 First Place Season 1": [
+        19395
+    ],
+    "19396": "QEL 4s EU Div3 Second Place Season 1",
+    "QEL 4s EU Div3 Second Place Season 1": [
+        19396
+    ],
+    "19397": "QEL 4s EU Div3 Third Place Season 1",
+    "QEL 4s EU Div3 Third Place Season 1": [
+        19397
+    ],
+    "19398": "QEL 4s EU Div3 Participant Season 1",
+    "QEL 4s EU Div3 Participant Season 1": [
+        19398
+    ],
+    "19399": "QEL 4s Staff Season 1",
+    "QEL 4s Staff Season 1": [
+        19399
+    ],
+    "19400": "QEL MGE 2v2 NA Invite First Place 2027",
+    "QEL MGE 2v2 NA Invite First Place 2027": [
+        19400
+    ],
+    "19401": "QEL MGE 2v2 NA Invite Second Place 2027",
+    "QEL MGE 2v2 NA Invite Second Place 2027": [
+        19401
+    ],
+    "19402": "QEL MGE 2v2 NA Invite Third Place 2027",
+    "QEL MGE 2v2 NA Invite Third Place 2027": [
+        19402
+    ],
+    "19403": "QEL MGE 2v2 NA Invite Participant 2027",
+    "QEL MGE 2v2 NA Invite Participant 2027": [
+        19403
+    ],
+    "19404": "QEL MGE 2v2 EU Invite First Place 2027",
+    "QEL MGE 2v2 EU Invite First Place 2027": [
+        19404
+    ],
+    "19405": "QEL MGE 2v2 EU Invite Second Place 2027",
+    "QEL MGE 2v2 EU Invite Second Place 2027": [
+        19405
+    ],
+    "19406": "QEL MGE 2v2 EU Invite Third Place 2027",
+    "QEL MGE 2v2 EU Invite Third Place 2027": [
+        19406
+    ],
+    "19407": "QEL MGE 2v2 EU Invite Participant 2027",
+    "QEL MGE 2v2 EU Invite Participant 2027": [
+        19407
+    ],
+    "19408": "QEL MGE 2v2 Staff 2027",
+    "QEL MGE 2v2 Staff 2027": [
+        19408
+    ],
+    "19414": "poLANd.tf Winner 2027",
+    "poLANd.tf Winner 2027": [
+        19414
+    ],
+    "19415": "poLANd.tf 2nd Place 2027",
+    "poLANd.tf 2nd Place 2027": [
+        19415
+    ],
+    "19416": "poLANd.tf 3rd Place 2027",
+    "poLANd.tf 3rd Place 2027": [
+        19416
+    ],
+    "19417": "poLANd.tf Attendee 2027",
+    "poLANd.tf Attendee 2027": [
+        19417
+    ],
+    "19418": "poLANd.tf Staff 2027",
+    "poLANd.tf Staff 2027": [
+        19418
+    ],
+    "31658": "Taunt: Tex Support",
+    "Taunt: Tex Support": [
+        31658
+    ],
+    "31659": "Taunt: Get Well Soon",
+    "Taunt: Get Well Soon": [
+        31659
+    ],
+    "31660": "Taunt: No Sweat!",
+    "Taunt: No Sweat!": [
+        31660
+    ],
+    "31661": "Captain Kringle",
+    "Captain Kringle": [
+        31661
+    ],
+    "31662": "Jolly Jacket",
+    "Jolly Jacket": [
+        31662
+    ],
+    "31663": "Chimney Kickers",
+    "Chimney Kickers": [
+        31663
+    ],
+    "31664": "Enginear Warmers",
+    "Enginear Warmers": [
+        31664
+    ],
+    "31665": "Level Two Insulation",
+    "Level Two Insulation": [
+        31665
+    ],
+    "31666": "Woodsman",
+    "Woodsman": [
+        31666
+    ],
+    "31667": "Lumberslacks",
+    "Lumberslacks": [
+        31667
+    ],
+    "31668": "Snowstorm Scorcher",
+    "Snowstorm Scorcher": [
+        31668
+    ],
+    "31669": "Frostbiters",
+    "Frostbiters": [
+        31669
+    ],
+    "31670": "Heartburn",
+    "Heartburn": [
+        31670
+    ],
+    "31671": "Knight's Oath",
+    "Knight's Oath": [
+        31671
+    ],
+    "31672": "Frosty Frontliner",
+    "Frosty Frontliner": [
+        31672
+    ],
+    "31673": "Permafrost Parka",
+    "Permafrost Parka": [
+        31673
+    ],
+    "31674": "Tundra Trousers",
+    "Tundra Trousers": [
+        31674
+    ],
+    "31675": "Gridiron Gunner",
+    "Gridiron Gunner": [
+        31675
+    ],
+    "31676": "The Super Baller",
+    "The Super Baller": [
+        31676
+    ],
+    "31677": "Boston Blitz Kit",
+    "Boston Blitz Kit": [
+        31677
+    ],
+    "31678": "Patriots Legacy",
+    "Patriots Legacy": [
+        31678
+    ],
+    "31679": "Bomber Commander",
+    "Bomber Commander": [
+        31679
+    ],
+    "31680": "Nimble Runagate",
+    "Nimble Runagate": [
+        31680
+    ],
+    "31681": "Snitch's Stitches",
+    "Snitch's Stitches": [
+        31681
+    ],
+    "31682": "Quack's Rags",
+    "Quack's Rags": [
+        31682
+    ],
+    "31683": "The Butcher",
+    "The Butcher": [
+        31683
     ]
 }
